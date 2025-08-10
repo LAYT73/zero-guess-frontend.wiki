@@ -1,20 +1,20 @@
 # Roadmap
 
-## v0.1.0 - Completed
+## v0.1.x - Completed
 
 1. NPM publish and CI/CD.
 2. `zgf` command for project initialization.
 3. `zgf-preset` command for `zgf` presets.
 4. Web docs and README.md.
 
-## v0.2.0 - Completed
+## v0.2.x - Completed
 
 1. `zgf g` command for generating components.
 2. YAML templates, hooks.
 3. Config `.zgfconfig.json`.
 4. Translate docs and README into Russian.
 
-## v0.3.0
+## v0.3.x
 
 1. Wrapper for package manager - `zgf add <packageName>`, `zgf run <script>`.
 2. Store for reusable files: hooks, libs, components, patterns, best practices, etc.
@@ -23,7 +23,7 @@
 5. Improve features from v0.1.0–v0.2.0.
 6. `npx zgf` support.
 
-## v0.4.0
+## v0.4.x
 
 1. `zgf config eslint` command to edit config using interactive mode with rules description.
 2. `zgf toggle js/ts` to change project language from `js/ts` to `ts/js`.
@@ -32,7 +32,7 @@
 5. Add hooks preset for all YAML templates.
 6. `zgf addon <addonName>` command. For example `zgf addon i18n`. This command automatically integrates addons into your project.
 
-## v0.5.0
+## v0.5.x
 
 1. `zgf init` to integrate ZGF features into React Vite projects.
 2. Package optimization.
@@ -40,7 +40,7 @@
 4. Create articles about CLI.
 5. Create YouTube channel with video demonstrations.
 
-## v0.6.0
+## v0.6.x
 
 1. Bug fixes and refactoring.
 2. Improve README and Web Docs.
